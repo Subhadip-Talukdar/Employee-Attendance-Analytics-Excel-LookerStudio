@@ -262,4 +262,4 @@ It can support HR and business stakeholders in monitoring attendance, identifyin
 
 **Subhadip Talukdar**
 
-**Excel | SQL | Python | Pandas | NumPy | Matplotlib | Looker Studio | Data Visualization | Dashboard Development | Data Analysis**
+**Excel | SQL | Python | Pandas | NumPy | Matplotlib | Looker Studio | Data Visualization | Dashboard Development | Data Analysis** 
