@@ -1,5 +1,5 @@
 # Employee Attendance Analytics Dashboard
-> **Live Interactive Dashboard:** [View Uber Executive Dashboard on Looker Studio](https://datastudio.google.com/reporting/b2296556-b2b3-4897-97f9-e94bfcb61005)
+> **Live Interactive Dashboard:** [View Employee Attendance Analytics Dashboard on Looker Studio](https://datastudio.google.com/reporting/b2296556-b2b3-4897-97f9-e94bfcb61005)
 ## Introduction
 
 I recently completed an **Employee Attendance Analytics Dashboard project** focused on transforming employee attendance data into meaningful workforce and productivity insights.
