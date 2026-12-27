@@ -1,5 +1,5 @@
 # Employee Attendance Analytics Dashboard
-
+> **Live Interactive Dashboard:** [View Uber Executive Dashboard on Looker Studio](https://datastudio.google.com/reporting/b2296556-b2b3-4897-97f9-e94bfcb61005)
 ## Introduction
 
 I recently completed an **Employee Attendance Analytics Dashboard project** focused on transforming employee attendance data into meaningful workforce and productivity insights.
@@ -37,7 +37,7 @@ Employee-Attendance-Analytics-Dashboard/
 ├── 📁 Dashboard/
 │   ├── Employee_Attendance_Dashboard_Page_1.jpg
 │   └── Employee_Attendance_Dashboard_Page_2.jpg
-│
+│   └── Employee_Attendance_Dashboard.pdf
 └── 📄 README.md
 ```
 
@@ -114,7 +114,7 @@ The KPI section provides an executive-level overview of:
 - Average Productive Hours
 - Average Overtime Hours
 - Average Productivity Ratio
-- Employees on Leave
+- Leave Days
 
 **Filters:** Designation | Attendance Status | Employment Type | Office Location | Department | Employee ID | Work Mode | Gender | Shift Type | Date Range
 
@@ -143,9 +143,9 @@ This page provides deeper insights into employee demographics, leave patterns, p
 | Late Arrival Rate | 49.63% |
 | Average Productive Hours | 7.73 |
 | Average Overtime Hours | 0.15 |
-| Average Productivity Ratio | 88.34% |
-| Employees on Leave | 2,635 |
-| Total Overtime Hours | 8,309 |
+| Average Productivity Ratio | 88.59% |
+| Leave Days | 2,635 |
+| Total Overtime Hours | 8,308.79 |
 
 ## Attendance Analysis
 
@@ -221,7 +221,7 @@ The dashboard reports:
 
 **Average Productive Hours: 7.73**
 
-**Average Productivity Ratio: 88.34%**
+**Average Productivity Ratio: 88.59%**
 
 The designation-level analysis provides a comparison of net productive hours across different roles.
 
@@ -229,7 +229,7 @@ The designation-level analysis provides a comparison of net productive hours acr
 
 The dashboard also provides visibility into employee overtime.
 
-**Total Overtime Hours: 8,309**
+**Total Overtime Hours: 8,308.79**
 
 **Average Overtime Hours: 0.15**
 
@@ -243,10 +243,10 @@ This analysis can help stakeholders understand additional working hours and iden
 4. The displayed late-arrival rate is **49.63%**.
 5. The displayed early-exit rate is **32.39%**.
 6. Average productive hours are **7.73 hours**.
-7. The average productivity ratio is **88.34%**.
+7. The average productivity ratio is **88.59%**.
 8. Attendance performance across the displayed office locations is relatively consistent.
 9. Casual Leave and Sick Leave are the larger displayed leave categories.
-10. The dashboard provides visibility into approximately **8,309 overtime hours**.
+10. The dashboard provides visibility into approximately **8,308.79 overtime hours**.
 
 ## Conclusions
 
