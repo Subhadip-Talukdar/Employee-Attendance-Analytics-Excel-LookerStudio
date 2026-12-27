@@ -37,7 +37,6 @@ Employee-Attendance-Analytics-Dashboard/
 ├── 📁 Dashboard/
 │   ├── Employee_Attendance_Dashboard_Page_1.jpg
 │   └── Employee_Attendance_Dashboard_Page_2.jpg
-│   └── Employee_Attendance_Dashboard.pdf
 └── 📄 README.md
 ```
 
